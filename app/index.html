@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Finds — Black Friday Deal Finder 2026</title>
+<meta name="description" content="Real Black Friday and Cyber Monday deals, checked today, 27 November 2026. Every price verified at the store or in a deals source that names the store.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#/">Friday&nbsp;Finds</a>
+    <p class="tagline">Black Friday deal finder &mdash; real deals, checked today</p>
+    <p class="dateline">Prices checked <strong>27 Nov 2026, 08:00 UTC</strong> &middot; Black Friday is today &middot; Cyber Monday 30 Nov</p>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <section class="stats" id="stats" aria-label="Deal summary"></section>
+
+  <section class="controls" aria-label="Search and filters">
+    <input id="q" type="search" placeholder="Search deals — try &quot;headphones&quot;" aria-label="Search deals" autocomplete="off">
+    <div class="chips" id="catChips" role="group" aria-label="Filter by category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="storeSel" aria-label="Filter by store"></select>
+      </label>
+      <label>Min discount
+        <select id="discSel" aria-label="Minimum discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sortSel" aria-label="Sort deals">
+          <option value="pct">Biggest discount</option>
+          <option value="saved">Biggest saving ($)</option>
+          <option value="price">Lowest price</option>
+          <option value="name">Name A&ndash;Z</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="grid" id="grid" aria-label="Deals"></section>
+
+  <section class="detail" id="detail" hidden></section>
+
+  <section class="how">
+    <h2>How we check a deal</h2>
+    <p>Every price on this page was read on <strong>27 November 2026</strong> at the store named on the card, or in a deals roundup that names that store and its price. The &ldquo;usual&rdquo; price is the price the store itself charged before the sale &mdash; not an inflated strike price. Where a store&rsquo;s strike price looks inflated, we say so instead of repeating the big fake percentage.</p>
+    <h3>What the verdict means</h3>
+    <ul>
+      <li><span class="v v-new">New low</span> &mdash; a source that tracks price history says this is the lowest price ever for the item.</li>
+      <li><span class="v v-strong">Strong deal</span> &mdash; a genuine cut of 20% or more off the price the item actually sold at.</li>
+      <li><span class="v v-routine">Routine sale</span> &mdash; a real but small cut; the item goes on sale like this often.</li>
+      <li><span class="v v-weak">Weak &mdash; inflated was-price</span> &mdash; the advertised saving rests on a strike price the item never really sold at.</li>
+    </ul>
+    <p class="fine">Prices move all day on Black Friday. Always confirm the price at checkout before you buy. Store links open the store&rsquo;s own search for the exact product. Friday Finds is an independent finder and is not affiliated with any store named here.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Friday Finds &middot; Black Friday 2026 &middot; All 50 deals checked 27 Nov 2026, 08:00 UTC &middot; Sources named on every deal.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
